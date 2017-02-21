@@ -1,6 +1,6 @@
 **First Comers** 
 
-This is where the things I find useful will be gathered while I make my way through the course **IFT6266 - Deep Learning** taught at **Université de Montréal**.
+This repo is where the things I find useful will be gathered while I make my way through the course **IFT6266 - Deep Learning** taught at **Université de Montréal**.
 
 Amongst other things, this will be the story of my journey to better understanding Deep Nets. I hope this comes in handy to any curious soul out there.
 
