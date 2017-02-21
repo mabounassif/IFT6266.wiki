@@ -4,4 +4,4 @@ This is where the things I find useful will be gathered while I make my way thro
 
 Amongst other things, this will be the story of my journey to better understanding Deep Nets. I hope this comes in handy to any curious soul out there.
 
-N.B: I encourage constructive feedback (pull requests) that will help me and others better understand the material.
+**N.B.** I encourage constructive feedback (ideally in the form of pull requests) that will help me and others better understand the material.
