@@ -2,6 +2,6 @@
 
 This is where the things I find useful will be gathered while I make my way through the course **IFT6266** taught at **Université de Montréal**.
 
-Amongst other things, this will be the story of my journey to better understanding Deep Nets.
+Amongst other things, this will be the story of my journey to better understanding Deep Nets. I hope this comes in handy to any curious soul out there.
 
-N.B: Please send me any constructive feedback (pull requests) that will help me and others better understand the material.
+N.B: I encourage constructive feedback (pull requests) that will help me and others better understand the material.
